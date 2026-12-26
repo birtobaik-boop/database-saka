@@ -44,7 +44,7 @@ route=async()=>{
  if(h!=awal){$('#m').insertAdjacentHTML('afterbegin',`<h2 class="atas">${M[h][1]}</h2>`);return}
  const isi=admin?['anggota','pengajuan','kegiatan','pelatihan','prestasi','dokumen','pengumuman','audit','backup']:['kegiatan','pelatihan','prestasi','dokumen','pengumuman','pengajuan'];
  const {data}=await db.from('pengumuman').select('*').order('tanggal',{ascending:false}).limit(1);
- const p=data&&data[0];
+ const p=data&&data[0];document.querySelectorAll('.atas').forEach(e=>e.remove());
  $('#m').insertAdjacentHTML('afterbegin',`<div class="atas"><div class="hero"><small>Salam Pramuka 👋</small><div>${admin?'Admin Saka':esc(me.nama)}</div><small>Saka Bhayangkara Polres Ternate</small></div><div class="card"><div class="grid">${isi.map(tautan).join('')}</div></div>${p?`<div class="info"><b>📢 ${esc(p.judul)}</b><br>${esc(p.isi)}</div>`:''}</div>`);
 };
 onhashchange=route;
