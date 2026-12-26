@@ -1,0 +1,22 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DATABASE SAKA BHAYANGKARA POLRES TERNATE</title><link rel="manifest" href="manifest.json"><meta name="theme-color" content="#b3121b"><link rel="apple-touch-icon" href="logo.png">
+<style>
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 system-ui,sans-serif;background:#f4f4f4;color:#000}
+header{background:#000;color:#fff;border-bottom:8px solid #b3121b;box-shadow:0 4px 0 #fff;padding:12px;display:flex;gap:12px;align-items:center}
+header img{width:48px;height:48px;object-fit:contain}header b{flex:1;line-height:1.2}
+nav{display:flex;overflow-x:auto;background:#b3121b;margin-top:4px}nav a{color:#fff;padding:10px 14px;text-decoration:none;white-space:nowrap}nav a.on{background:#fff;color:#000;font-weight:700}
+main{max-width:1100px;margin:auto;padding:16px}.card{background:#fff;border-top:3px solid #b3121b;padding:14px;margin-bottom:14px}
+input,select,textarea{width:100%;padding:10px;border:1px solid #999;font:inherit;margin:2px 0 10px}
+button{background:#b3121b;color:#fff;border:0;padding:8px 14px;font:inherit;cursor:pointer;margin:2px}button.alt{background:#000}
+.wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;background:#fff}th,td{border-bottom:1px solid #ddd;padding:8px;text-align:left;vertical-align:top}th{background:#000;color:#fff}
+.stat{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}.stat b{font-size:32px;display:block}
+.bar{background:#b3121b;height:10px}dialog{width:min(520px,94vw);border:0;border-top:6px solid #b3121b}
+@media print{header,nav,button,input{display:none}}
+</style></head><body>
+<header><img src="logo.png" alt="Logo"><b>DATABASE SAKA BHAYANGKARA<br>POLRES TERNATE</b><button id="out" hidden>Keluar</button></header>
+<nav id="nav"></nav><main id="m">Memuat…</main><dialog id="d"></dialog>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.2/dist/jspdf.umd.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/jspdf-autotable@3.8.4/dist/jspdf.plugin.autotable.min.js"></script>
+<script src="config.js"></script><script src="app.js"></script></body></html>
